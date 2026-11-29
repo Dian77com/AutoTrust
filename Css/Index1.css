@@ -1,0 +1,179 @@
+body {
+  font-family: "Manrope", Arial, sans-serif;
+  padding: 0px 20px;
+}
+
+.logoheader{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+}
+#Header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kategorit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-weight: 650;
+    color: var(--color-dark);
+}
+.kategoria1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3px;
+
+    
+}
+.k1{
+    margin: 2px;
+    margin-top: 10px;
+
+}
+.GarazhiIm{
+    min-height: 42px;
+    font-size: 14px;
+    padding: 0px 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    gap: 10px;
+    font-weight: bold;
+    color: white;
+    background-color: var(--btn-dark-bg);
+    cursor: pointer;
+
+}
+
+#bodysection{
+    background-image:linear-gradient(to right, rgba(10, 21, 21, 0.95), rgba(10, 21, 21, 0.15)),url("../Photos/bmw-hero.png");
+    min-width: 100%;
+    height: 600px;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.kategoria1 span{
+    background-color: var(--heading-dot);
+    border-radius: 50%;
+    width: 5px;
+    height: 5px;
+}
+#GarazhiHeader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logotext{
+    font-size: 27px;
+    color: var(--color-dark);
+}
+.logotext span{
+    color: var(--logo-dot);
+}
+#kategoritHeader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+:root {
+  --color-primary: #C6F56A;
+  --color-dark: #152321;
+  --color-white: #FFFFFF;
+  --color-green-dark: #4F6E21;
+  --logo-dot: #8BB342;
+  --heading-dot: #85B839;
+
+  --bg-page: var(--color-white);
+  --bg-card: var(--color-white);
+  --bg-section: #F3F5F3;
+  --bg-hero: #111B1B;
+  --bg-hero-mobile: #101C1B;
+  --bg-passport: var(--color-dark);
+  --bg-footer: #F6F8F4;
+
+  --text-main: var(--color-dark);
+  --text-muted: #6E7774;
+  --text-on-dark: var(--color-white);
+  --link-hover: var(--color-green-dark);
+  --border-color: #E2E7E4;
+  --focus-ring: #84B837;
+
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-text: var(--color-dark);
+  --btn-primary-hover: #D6FF92;
+  --btn-dark-bg: var(--color-dark);
+  --btn-dark-text: var(--color-white);
+  --btn-dark-hover: #2A423D;
+
+  --error-text: #9D3C1C;
+  --error-bg: #FFF3EC;
+  --error-border: #F2D1BF;
+
+  --shade-2c491a: #2C491A;
+  --shade-34433e: #34433E;
+  --shade-344c30: #344C30;
+  --shade-35443d: #35443D;
+  --shade-40573a: #40573A;
+  --shade-4c5a50: #4C5A50;
+  --shade-506346: #506346;
+  --shade-526246: #526246;
+  --shade-526448: #526448;
+  --shade-586552: #586552;
+  --shade-587b28: #587B28;
+  --shade-5c872c: #5C872C;
+  --shade-5e832b: #5E832B;
+  --shade-647268: #647268;
+  --shade-65756d: #65756D;
+  --shade-68746b: #68746B;
+  --shade-68756f: #68756F;
+  --shade-698153: #698153;
+  --shade-6b7d5d: #6B7D5D;
+  --shade-6c7c60: #6C7C60;
+  --shade-6c7c61: #6C7C61;
+  --shade-6c9140: #6C9140;
+  --shade-6d8465: #6D8465;
+  --shade-6f914a: #6F914A;
+  --shade-729543: #729543;
+  --shade-748074: #748074;
+  --shade-74836b: #74836B;
+  --shade-74973c: #74973C;
+  --shade-788572: #788572;
+  --shade-78915e: #78915E;
+  --shade-789952: #789952;
+  --shade-7a925e: #7A925E;
+  --shade-7b817b: #7B817B;
+  --shade-7b837e: #7B837E;
+  --shade-7b847d: #7B847D;
+  --shade-7c847c: #7C847C;
+  --shade-7c857d: #7C857D;
+  --shade-7c8b71: #7C8B71;
+  --shade-7c9167: #7C9167;
+  --shade-7c955e: #7C955E;
+  --shade-7d8c71: #7D8C71;
+  --shade-7e877f: #7E877F;
+  --shade-7f8c7c: #7F8C7C;
+  --shade-809577: #809577;
+  --shade-82946d: #82946D;
+  --shade-82b43c: #82B43C;
+  --shade-859083: #859083;
+  --shade-85917d: #85917D;
+  --shade-86907e: #86907E;
+  --shade-87907f: #87907F;
+  --shade-87937b: #87937B;
+  --shade-87977b: #87977B;
+  --shade-8a9680: #8A9680;
+  --shade-8a987d: #8A987D;
+  --shade-8b928b: #8B928B;
+}

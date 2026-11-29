@@ -1,0 +1,182 @@
+AUTOTRUST
+Udhëzues për Git dhe GitHub për Dianin dhe shokun
+
+Rrjedha për çdo detyrë
+Përditëso main → krijo branch → puno → commit → push → Pull Request → merge.
+
+Shembull gjatë udhëzuesit
+Diani punon në feature/login.
+Shoku punon në feature/veturat.
+Secili i përdor komandat me emrin e branch-it të vet.
+
+
+1. Hape projektin për herë të parë
+
+Nëse e ke tashmë projektin, hape folderin e AutoTrust në VS Code dhe
+zgjedh Terminal → New Terminal. Vazhdo te hapi 2.
+
+Nëse shoku ende s’e ka projektin në kompjuter, le ta kopjojë linkun HTTPS
+nga Code në GitHub. Në terminal, brenda folderit ku dëshiron ta vendosë
+projektin, le ta klonojë një herë.
+
+    git clone URL_E_REPOS
+    cd EMRI_I_FOLDERIT
+    git status
+
+Zëvendëso URL_E_REPOS me linkun e kopjuar dhe EMRI_I_FOLDERIT me emrin
+e folderit të krijuar nga klonimi. Për repo private i duhet qasje për
+klonim dhe leje shkrimi për push në të njëjtën repo. Nëse s’mundesh
+me ia dhënë vetë qasjen në repon e UBT-së, kërkoja profesorit ose
+administratorit të organizatës.
+
+Nëse commit-i i parë jep “Author identity unknown”, secili i vendos
+emrin dhe email-in e vet brenda projektit.
+
+    git config user.name "Emri Mbiemri"
+    git config user.email "EMAILI_JYT"
+
+
+2. Merr ndryshimet e fundit nga main
+
+Bëje këtë secilën herë kur nis një detyrë të re.
+
+    git status
+    git switch main
+    git pull --ff-only origin main
+
+Te git status kontrollo branch-in dhe ndryshimet lokale. Nëse ke punë
+pa commit nga detyra e mëparshme, ruaje në branch-in ku e ke nisur
+para se me kalu në main. Nëse pull jep gabim, ndalu te ai hap.
+
+origin është emri i zakonshëm i repos në GitHub. main është branch-i
+kryesor. --ff-only e përditëson main kur Git mund ta çojë përpara
+pa krijuar një merge lokal.
+
+
+3. Krijo branch për detyrën
+
+Kur main të jetë përditësuar, krijo branch-in dhe kontrollo emrin.
+
+    git switch -c feature/login
+    git branch --show-current
+
+Komanda e parë e krijon branch-in dhe të kalon në të. Komanda e dytë
+duhet të shfaqë feature/login. Shoku e përdor feature/veturat për
+detyrën e vet. Kur kthehesh nesër në një branch që ekziston, përdor
+git switch feature/login, pa parametrin -c.
+
+
+4. Ruaje punën me commit
+
+Bëji ndryshimet dhe ruaji skedarët në VS Code me Ctrl+S. Pastaj, nga
+folderi kryesor i repos, shkruaji komandat më poshtë.
+
+    git status
+    git add .
+    git diff --staged
+    git commit -m "Add login page"
+
+git add . i përgatit për commit ndryshimet nga folderi ku je.
+Nëse po ruan vetëm faqen e login-it dhe ajo është në folderin kryesor,
+përdor git add login.html në vend të git add .
+git diff --staged tregon çka po hyn në commit. Nëse terminali e hap
+në pamje me faqe, shtyp q për të dalë nga ajo pamje.
+git commit e ruan një version të këtyre ndryshimeve në kompjuter.
+
+
+5. Dërgoje branch-in në GitHub
+
+Komanda për dërgimin e parë të këtij branch-i është kjo.
+
+    git push -u origin feature/login
+
+-u e lidh branch-in lokal me atë në GitHub. Për commit-et pasuese
+në të njëjtin branch, bëj add dhe commit, pastaj përdor git push.
+
+    git push
+
+Nëse e ke hapur tashmë një Pull Request për këtë branch, push-i i ri
+e përditëson atë Pull Request.
+
+
+6. Hape Pull Request dhe bëje merge
+
+  a. Hape repon në GitHub dhe kliko Compare & pull request.
+     Nëse s’të del butoni, shko te Pull requests → New pull request.
+  b. Cakto base = main dhe compare = feature/login.
+     base e merr punën. compare e përmban punën që do ta futësh.
+  c. Shkruaj titullin dhe kliko Create pull request.
+  d. Shoku mund t’i kontrollojë ndryshimet te Files changed.
+  e. Kur detyra është gati dhe janë plotësuar kushtet e repos,
+     kliko Merge pull request, pastaj Confirm merge.
+
+Pas merge-it, secili e përditëson main te kompjuteri i vet.
+
+    git switch main
+    git pull --ff-only origin main
+
+Për detyrën pasuese, përsëriti hapat 2 dhe 3 me një emër të ri branch-i.
+
+
+7. Merr ndryshimet nga main ndërsa ende je në detyrën tënde
+
+P.sh. shoku e ka bërë merge feature/veturat, por ti ende po punon në
+feature/login. Ruaje punën tënde me commit dhe ndiqi komandat.
+
+    git switch feature/login
+    git fetch origin
+    git merge origin/main
+    git push
+
+fetch i merr informacionet e fundit nga GitHub. merge origin/main
+i fut në branch-in ku je ndryshimet që kanë hyrë në main në GitHub.
+Nëse është push-i i parë për branch-in tënd, përdor komandën me -u
+nga hapi 5. Nëse merge jep konflikt, rregulloje para se të bësh push.
+
+
+8. Rregullo një merge conflict
+
+Konflikti del, për shembull, kur të dy e ndryshoni të njëjtën pjesë
+të menusë. Git të kërkon të vendosësh si duhet të duket rezultati.
+
+  a. Shkruaj git status për të parë skedarët me konflikt.
+  b. Hapi në VS Code. Lexo të dyja pjesët, vendos çka duhet mbajtur
+     dhe largo shenjat e konfliktit. Ruaji skedarët.
+  c. Nëse konflikti ishte te index.html, përdor këto komanda.
+     Përsërite git add për secilin skedar tjetër që e rregullove.
+
+    git add index.html
+    git status
+    git commit -m "Resolve merge conflict"
+    git push
+
+Para commit-it, git status duhet të tregojë që konfliktet janë
+zgjidhur. Për ta anuluar një merge që ende është në proces, përdor
+git merge --abort.
+
+
+9. Merge direkt nga terminali
+
+Këtë mënyrë përdore kur e keni zgjedhur merge-in nga terminali dhe
+rregullat e repos lejojnë push direkt në main. Shembulli vlen kur
+feature/login ekziston lokalisht dhe ka versionin që doni ta futni.
+
+    git switch main
+    git pull --ff-only origin main
+    git merge feature/login
+    git push origin main
+
+
+Komanda për kontroll të shpejtë
+
+    git status                Shfaq gjendjen e punës.
+    git branch --show-current Shfaq branch-in ku je.
+    git branch -a             Shfaq branch-at lokalë dhe të GitHub-it
+                              që kompjuteri yt i njeh.
+    git log --oneline -5      Shfaq pesë commit-et e fundit.
+    git remote -v             Shfaq linkun e repos që ke të lidhur.
+
+Dokumentacioni
+https://git-scm.com/docs/git-pull
+https://git-scm.com/docs/git-merge
+https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request
