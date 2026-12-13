@@ -548,9 +548,6 @@
         align-items:center;
         gap: 10px;
         border-radius: 20px;
-
-
-
     }
 
     #Marka{
@@ -564,11 +561,6 @@
         cursor: pointer;
         padding-bottom: 5px;
         appearance:base-select;
-
-        
-
-
-
     }
     #Marka:focus{
         border: none;
@@ -719,17 +711,8 @@
         width:300px;
         min-height: 50px;
         background-color: white;
-
-
-
-
-        
-
-
     }
-    /* ============================= */
-    /* PASAPORTA DIGJITALE           */
-    /* ============================= */
+
 
     #pasaporta {
         margin-inline: -30px;
@@ -776,10 +759,6 @@
         gap: 6%;
     }
 
-
-    /* ============================= */
-    /* ANA E MAJTË                   */
-    /* ============================= */
 
     .at-copy {
         padding-left: 20px;
@@ -853,8 +832,6 @@
     }
 
 
-    /* Shenjat e kontrollit */
-
     .at-copy li::before,
     .at-history li::before,
     .at-note::after {
@@ -884,8 +861,6 @@
     }
 
 
-    /* Butoni */
-
     .at-copy a {
         width: fit-content;
         background: var(--btn-primary-bg);
@@ -908,10 +883,6 @@
         margin-top: 11px;
     }
 
-
-    /* ============================= */
-    /* KARTELA E PASAPORTËS          */
-    /* ============================= */
 
     #at-demo {
         scroll-margin-top: 115px;
@@ -958,8 +929,6 @@
     }
 
 
-    /* Informacionet e veturës */
-
     .at-car {
         margin: 21px 0;
         gap: 12px;
@@ -990,10 +959,6 @@
         border-radius: 7px;
     }
 
-
-    /* ============================= */
-    /* SERVISIMET DHE RAPORTI        */
-    /* ============================= */
 
     .at-tabs {
         position: relative;
@@ -1034,7 +999,6 @@
     }
 
 
-    /* Historiku i servisimeve */
 
     .at-history li:not(:last-child) {
         padding-bottom: 22px;
@@ -1072,8 +1036,6 @@
     }
 
 
-    /* Raporti i mekanikut */
-
     .at-report {
         font-size: 13px;
         line-height: 1.75;
@@ -1083,27 +1045,592 @@
         margin-top: 24px;
     }
 
+    #procesi,
+    #servisi {
+        max-width: 1180px;
+        margin: 0 auto;
+        font-family: "Manrope", Arial, sans-serif;
+        scroll-margin-top: 100px;
+    }
 
-    /* Fundi i kartelës */
 
-    .at-note {
+    #procesi *,
+    #servisi * {
+        box-sizing: border-box;
+    }
+
+
+    #procesi p,
+    #procesi h2,
+    #procesi h3,
+    #servisi p,
+    #servisi h2,
+    #servisi h3 {
+        margin: 0;
+    }
+
+
+    #procesi svg,
+    #servisi svg {
+        width: 20px;
+        height: 20px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+    }
+
+
+    #procesi {
+        padding-top: 45px;
+        padding-bottom: 65px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+
+    .procesiHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 32px;
+    }
+
+
+    .procesiHeader p {
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        color: #7c847c;
+    }
+
+
+    .procesiHeader h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -1.2px;
+        color: var(--color-dark);
+    }
+
+
+    .procesiCards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+
+    .procesiCard {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+
+    .procesiIcon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        background-color: #f6f9f1;
+        border: 1px solid #e1e7dc;
+        border-radius: 9px;
+        color: var(--color-green-dark);
+    }
+
+
+    .procesiInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+
+    .procesiInfo h3 {
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--color-dark);
+    }
+
+
+    .procesiInfo p {
+        font-size: 11.5px;
+        font-weight: 700;
+        line-height: 1.8;
+        color: #87907f;
+    }
+
+
+    #servisi {
+        padding-top: 72px;
+        padding-bottom: 80px;
+    }
+
+
+    .servisiContainer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 60px;
+    }
+
+
+    .servisiLeft,
+    .servisiRight {
+        width: 45.2%;
+    }
+
+
+    .servisiLabel {
+        font-size: 8px;
+        font-weight: 800;
+        letter-spacing: 1.6px;
+        color: #7c847c;
+    }
+
+
+    #servisi .servisiLeft h2 {
+        margin-top: 20px;
+        margin-bottom: 16px;
+        font-size: 42px;
+        font-weight: 800;
+        letter-spacing: -1.8px;
+        line-height: 1.22;
+        color: var(--color-dark);
+    }
+
+
+    .servisiLeft h2 span {
+        color: var(--heading-dot);
+    }
+
+
+    .servisiDescription {
+        max-width: 370px;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.9;
+        color: #87907f;
+    }
+
+
+    .servisiOptions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 27px;
+    }
+
+
+    .servisiOption {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        min-height: 70px;
+        padding: 12px 13px;
+        border: 1px solid var(--border-color);
+        border-radius: 7px;
+        background-color: var(--color-white);
+        cursor: pointer;
+        transition: 0.2s ease;
+    }
+
+
+    .servisiOption:hover {
+        border-color: #a5b97d;
+        background-color: #fafcf7;
+    }
+
+
+    .servisiOption:has(input:checked) {
+        background-color: #f5f8ef;
+        border-color: #a3b96e;
+    }
+
+
+    .servisiOptionIcon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+        border-radius: 7px;
+        background-color: #eff4e7;
+        color: var(--color-green-dark);
+    }
+
+
+    #servisi .servisiOptionIcon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+
+    .servisiOptionText {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+
+    .servisiOptionText h3 {
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--color-dark);
+    }
+
+
+    .servisiOptionText p {
+        font-size: 11px;
+        font-weight: 700;
+        color: #87907f;
+    }
+
+
+    .servisiOption input[type="radio"] {
+        appearance: none;
+        width: 15px;
+        height: 15px;
+        margin: 0 0 0 auto;
+        flex-shrink: 0;
+        border: 1px solid #ccd3c9;
+        border-radius: 50%;
+        background-color: white;
+        cursor: pointer;
+    }
+
+
+    .servisiOption input[type="radio"]:checked {
+        border: 3px solid var(--color-dark);
+        background-color: var(--color-primary);
+    }
+
+
+    .servisiOption input[type="radio"]:focus-visible {
+        outline: 2px solid var(--focus-ring);
+        outline-offset: 3px;
+    }
+
+
+    .servisiNotice {
+        display: flex;
+        align-items: flex-start;
+        gap: 7px;
+        max-width: 345px;
+        margin-top: 20px;
+        color: #87907f;
+    }
+
+
+    #servisi .servisiNotice svg {
+        width: 12px;
+        height: 12px;
+        margin-top: 3px;
+    }
+
+
+    .servisiNotice p {
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.8;
+    }
+
+
+    .servisiRight {
+        background-color: var(--color-white);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 34px 27px 28px;
+        box-shadow: 0 8px 30px rgba(21, 35, 33, 0.025);
+    }
+
+
+    .rezervimiHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 28px;
+    }
+
+
+    .rezervimiHeader p {
+        color: #87907f;
+        font-size: 8px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+    }
+
+
+    #servisi .rezervimiHeader h2 {
+        margin-top: 10px;
+        font-size: 21px;
+        font-weight: 800;
+        letter-spacing: -0.8px;
+        color: var(--color-dark);
+    }
+
+
+    .rezervimiIcon {
+        width: 37px;
+        height: 37px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        border-radius: 8px;
+        background-color: #f2f7e9;
+        color: var(--color-green-dark);
+    }
+
+
+    #servisi .rezervimiIcon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+
+    .rezervimiInput {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        margin-bottom: 17px;
+    }
+
+
+    .rezervimiInput label,
+    .rezervimiOrari legend {
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--shade-586552);
+    }
+
+
+    .rezervimiInput input,
+    .rezervimiInput select {
+        width: 100%;
+        height: 42px;
+        padding: 0 12px;
+        background-color: #fafbf9;
+        border: 1px solid var(--border-color);
+        border-radius: 5px;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 800;
+        color: var(--shade-586552);
+        cursor: pointer;
+        outline: none;
+        transition: 0.2s ease;
+    }
+
+
+    .rezervimiInput input:focus,
+    .rezervimiInput select:focus {
+        border-color: var(--focus-ring);
+        box-shadow: 0 0 0 3px rgba(132, 184, 55, 0.12);
+    }
+
+    .rezervimiOrari {
+        border: none;
+        padding: 0;
+        margin: 0;
+        min-width: 0;
+    }
+
+
+    .rezervimiOrari legend {
+        padding: 0;
+        margin-bottom: 10px;
+    }
+
+
+    .orariGrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+
+    .orariGrid label {
+        position: relative;
+        cursor: pointer;
+    }
+
+
+    .orariGrid input {
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+    }
+
+
+    .orariGrid span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 38px;
+        border: 1px solid var(--border-color);
+        border-radius: 5px;
+        background-color: var(--color-white);
+        color: var(--color-dark);
+        font-size: 13px;
+        font-weight: 800;
+        transition: 0.2s ease;
+    }
+
+
+    .orariGrid label:hover span {
+        background-color: #f5f8ef;
+        border-color: #a3b96e;
+    }
+
+
+    .orariGrid input:checked + span {
+        background-color: var(--color-dark);
+        border-color: var(--color-dark);
+        color: var(--color-primary);
+    }
+
+
+    .orariGrid input:focus-visible + span {
+        outline: 2px solid var(--focus-ring);
+        outline-offset: 2px;
+    }
+
+    .rezervimiButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 9px;
+        width: 100%;
+        height: 46px;
+        margin-top: 19px;
+        background-color: var(--btn-dark-bg);
+        color: var(--btn-dark-text);
+        border: none;
+        border-radius: 7px;
+        font-size: 13px;
+        font-weight: 800;
+        font-family: inherit;
+        cursor: pointer;
+        transition: 0.25s ease;
+    }
+
+
+    .rezervimiButton:hover {
+        background-color: var(--btn-dark-hover);
+        transform: translateY(-2px);
+    }
+
+
+    .rezervimiButton:active {
+        transform: translateY(0);
+    }
+
+
+    #servisi .rezervimiButton svg {
+        width: 16px;
+        height: 16px;
+    }
+
+
+    .rezervimiFooter {
+        display: flex;
+        justify-content: center;
+        align-items: center;
         gap: 6px;
-        border-top: 1px solid var(--border-color);
-        padding-top: 13px;
+        margin-top: 13px;
+        color: #87907f;
+        font-size: 11px;
+        font-weight: 700;
     }
 
-    #pasaporta .at-note svg {
+
+    #servisi .rezervimiFooter svg {
         width: 11px;
-    }
-
-    .at-note::after {
-        margin-left: auto;
+        height: 11px;
     }
 
 
-    /* ============================= */
-    /* RESPONSIVE DESIGN             */
-    /* ============================= */
+    #servisi #rezervimiMesazhi:not(:empty) {
+        margin-top: 14px;
+        padding: 12px;
+        background-color: #f2f7e9;
+        color: var(--color-green-dark);
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+
+    #servisi #rezervimiMesazhi.gabim {
+        color: var(--error-text);
+        background-color: var(--error-bg);
+    }
+
+    @media (max-width: 900px) {
+
+
+        .procesiCards {
+            gap: 20px;
+        }
+
+
+        .servisiContainer {
+            flex-direction: column;
+            gap: 40px;
+        }
+
+
+        .servisiLeft,
+        .servisiRight {
+            width: 100%;
+            max-width: 550px;
+        }
+
+
+    }
+
+
+    @media (max-width: 700px) {
+
+
+        .procesiHeader {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+
+        .procesiCards {
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+
+
+    
+        .at-note {
+            gap: 6px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 13px;
+        }
+
+        #pasaporta .at-note svg {
+            width: 11px;
+        }
+
+        .at-note::after {
+            margin-left: auto;
+        }
+    }
+
 
     @media (max-width: 820px) {
 
@@ -1261,3 +1788,5 @@
         --shade-8a987d: #8A987D;
         --shade-8b928b: #8B928B;
     }
+
+
