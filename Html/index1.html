@@ -493,10 +493,227 @@
                         </div>
 
                     </div>
-                </div>   
+                </div>
+                <div class="Shikotegjitha">
+                    <Button>Shiko te gjitha</Button>
+                </div>
+   
 
 
             </section>
+            <!-- Pasaporta digjitale -->
+            <section id="pasaporta" lang="sq" aria-labelledby="at-heading">
+
+                <div class="at-layout">
+
+                    <!-- Ana e majtë -->
+                    <div class="at-copy">
+
+                        <div class="at-label">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M2 12a10 10 0 0 1 20 0M5 18c1-2 0-6 1-8a6.5 6.5 0 0 1 12.5 2c0 4-1 7-2 9M8 21c1-3 1-6 1-9a3 3 0 0 1 6 0c0 5-1 8-2 10M12 12c0 4 0 6-1 9M21.5 15l-.6 3"/>
+                            </svg>
+
+                            Pasaporta digjitale
+                        </div>
+
+                        <h2 id="at-heading">
+                            Çdo kilometër <br>
+                            ka një <span>histori.</span>
+                        </h2>
+
+                        <p>
+                            Një librezë digjitale që e ndjek veturën.
+                            Kontrollet, ndërhyrjet dhe kilometrat,
+                            të renditura qartë sipas datës.
+                        </p>
+
+                        <ul>
+                            <li>
+                                <strong>Historiku i servisimit</strong>
+                                Çfarë është bërë, kur dhe në sa kilometra.
+                            </li>
+
+                            <li>
+                                <strong>Raport nga mekaniku</strong>
+                                Gjetjet dhe shënimet e çdo kontrolli.
+                            </li>
+
+                            <li>
+                                <strong>Informacion që mund ta ndash</strong>
+                                Pronari vendos cilat regjistrime i shfaqen blerësit.
+                            </li>
+                        </ul>
+
+                        <a href="#at-demo">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/>
+                            </svg>
+
+                            Eksploro një pasaportë
+                        </a>
+
+                        <small>
+                            Shembull me të dhëna të regjistruara brenda platformës.
+                        </small>
+
+                    </div>
+
+
+                    <!-- Ana e djathtë -->
+                    <article id="at-demo" tabindex="-1"
+                        aria-label="Shembull i pasaportës digjitale">
+
+                        <!-- Header i kartelës -->
+                        <div class="at-title">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/>
+                            </svg>
+
+                            AutoTrust Passport
+
+                            <small>DEMO</small>
+
+                        </div>
+
+
+                        <!-- Informacionet e veturës -->
+                        <div class="at-car">
+
+                            <img src="../Photos/bmw-hero.png"
+                                width="83"
+                                height="62"
+                                loading="lazy"
+                                alt="BMW 320i">
+
+                            <div>
+                                <strong>BMW 320i</strong>
+
+                                2020 · Benzinë · Automatik
+
+                                <small>AT-2020-001</small>
+                            </div>
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 11l2-6h10l2 6M5 11h14l2 2v5H3v-5zM5 18v2M19 18v2M7 14h1M16 14h1"/>
+                            </svg>
+
+                        </div>
+
+
+                        <!-- Servisimet dhe raporti -->
+                        <div class="at-tabs" role="group"
+                            aria-label="Përmbajtja e pasaportës">
+
+                            <input type="radio"
+                                id="at-service"
+                                name="at-view"
+                                checked>
+
+                            <label for="at-service">
+                                Servisimet
+                            </label>
+
+                            <input type="radio"
+                                id="at-report"
+                                name="at-view">
+
+                            <label for="at-report">
+                                Raporti i kontrollit
+                            </label>
+
+
+                            <!-- Historiku i servisimeve -->
+                            <ol class="at-history">
+
+                                <li>
+                                    <strong>Servis periodik</strong>
+
+                                    Vaj motori dhe filtër vaji
+
+                                    <span>
+                                        98.400 km · Mekaniku demo A
+                                    </span>
+
+                                    <time datetime="2026-11-13">
+                                        13 nën 2026
+                                    </time>
+                                </li>
+
+                                <li>
+                                    <strong>Ndërrimi i frenave</strong>
+
+                                    Disqe dhe pllaka të përparme
+
+                                    <span>
+                                        91.200 km · Mekaniku demo B
+                                    </span>
+
+                                    <time datetime="2026-07-04">
+                                        4 korr 2026
+                                    </time>
+                                </li>
+
+                                <li>
+                                    <strong>Kontroll i përgjithshëm</strong>
+
+                                    Kontroll vizual dhe diagnostikë
+
+                                    <span>
+                                        85.400 km · Mekaniku demo A
+                                    </span>
+
+                                    <time datetime="2026-03-18">
+                                        18 mar 2026
+                                    </time>
+                                </li>
+
+                            </ol>
+
+
+                            <!-- Raporti i kontrollit -->
+                            <div class="at-report">
+
+                                <strong>Kontroll i përgjithshëm</strong>
+
+                                <time datetime="2026-03-18">
+                                    18 mar 2026
+                                </time>
+
+                                · 85.400 km
+
+                                <span>Mekaniku demo A</span>
+
+                                <strong>Shënimet e mekanikut</strong>
+
+                                U krye kontrolli vizual dhe diagnostika e veturës.
+                                Rekomandohet rishikimi i frenave të përparme
+                                në servisin e radhës.
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Fundi i kartelës -->
+                        <div class="at-note">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="5" y="10" width="14" height="10" rx="2"/>
+                                <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                            </svg>
+
+                            Çdo regjistrim ka datën dhe autorin e vet.
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+            
 
 
         </section>

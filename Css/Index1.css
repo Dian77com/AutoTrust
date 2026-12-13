@@ -412,7 +412,25 @@
     padding: 14px 20px;
     color: var(--color-dark);
     }
+    .Shikotegjitha{
+        width: 85%;
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        margin-top: 50px;
+    }
+    .Shikotegjitha button{
+        width: 120px;
+        height: 35px;
+        color: black;
+        background-color: white;
+        font-size: 13px;
+        border: 1px solid var(--text-muted);
+        border-radius: 5px;
+        font-weight: 500;
 
+
+    }
     .cardeatils .Topdetails {
         display: flex;
         justify-content: space-between;
@@ -707,6 +725,432 @@
 
         
 
+
+    }
+    /* ============================= */
+    /* PASAPORTA DIGJITALE           */
+    /* ============================= */
+
+    #pasaporta {
+        margin-inline: -30px;
+        padding: 66px 30px;
+
+        background:
+            radial-gradient(
+                circle at 4% 8%,
+                transparent 265px,
+                #ffffff06 270px,
+                transparent 410px
+            ),
+            var(--bg-passport);
+
+        color: var(--text-on-dark);
+        scroll-margin-top: 105px;
+        font-family: "Manrope", Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.5;
+    }
+
+    #pasaporta * {
+        box-sizing: border-box;
+    }
+
+    #pasaporta svg {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.6;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+    }
+
+    .at-layout {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 45.2%;
+        align-items: center;
+        gap: 6%;
+    }
+
+
+    /* ============================= */
+    /* ANA E MAJTË                   */
+    /* ============================= */
+
+    .at-copy {
+        padding-left: 20px;
+        color: #a9b7b2;
+    }
+
+    .at-label,
+    .at-copy a,
+    .at-title,
+    .at-car,
+    .at-note {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+    }
+
+    .at-label {
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        font-size: 10px;
+        font-weight: 800;
+        color: var(--color-primary);
+    }
+
+    .at-copy h2 {
+        margin: 28px 0 19px;
+        font-size: clamp(32px, 4vw, 48px);
+        font-weight: 800;
+        letter-spacing: -0.055em;
+        line-height: 1.11;
+        color: var(--text-on-dark);
+    }
+
+    .at-copy h2 span {
+        color: var(--color-primary);
+    }
+
+    .at-copy p {
+        max-width: 390px;
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .at-copy ul,
+    .at-history {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .at-copy ul {
+        margin: 29px 0 27px;
+        display: grid;
+        gap: 21px;
+    }
+
+    .at-copy li,
+    .at-history li {
+        position: relative;
+        padding-left: 33px;
+    }
+
+    .at-copy strong,
+    #at-demo strong {
+        display: block;
+        font-size: 13.5px;
+        font-weight: 800;
+        margin-bottom: 4px;
+        color: var(--text-on-dark);
+    }
+
+
+    /* Shenjat e kontrollit */
+
+    .at-copy li::before,
+    .at-history li::before,
+    .at-note::after {
+        content: "✓";
+        display: grid;
+        place-items: center;
+        width: 21px;
+        height: 21px;
+        border-radius: 50%;
+        color: var(--color-green-dark);
+        background: #eff6e7;
+        font-size: 11px;
+        flex: none;
+    }
+
+    .at-copy li::before,
+    .at-history li::before {
+        position: absolute;
+        left: 0;
+        top: 1px;
+    }
+
+    .at-copy li::before {
+        background: #c6f56a12;
+        box-shadow: inset 0 0 0 1px #c6f56a35;
+        color: var(--color-primary);
+    }
+
+
+    /* Butoni */
+
+    .at-copy a {
+        width: fit-content;
+        background: var(--btn-primary-bg);
+        color: var(--btn-primary-text);
+        padding: 14px 22px;
+        border-radius: 7px;
+        text-decoration: none;
+        font-weight: 800;
+        transition: background-color 0.3s ease;
+    }
+
+    .at-copy a:hover {
+        background: var(--btn-primary-hover);
+    }
+
+    .at-copy small,
+    .at-car small {
+        display: block;
+        font-size: 11px;
+        margin-top: 11px;
+    }
+
+
+    /* ============================= */
+    /* KARTELA E PASAPORTËS          */
+    /* ============================= */
+
+    #at-demo {
+        scroll-margin-top: 115px;
+        transform: rotate(1deg);
+        background: var(--bg-card);
+        color: var(--text-muted);
+        box-shadow: 0 12px 30px #0001;
+        padding: 24px 25px 22px;
+        border-radius: 13px;
+        min-width: 0;
+    }
+
+    #at-demo:focus,
+    .at-tabs input:focus-visible + label,
+    .at-copy a:focus-visible {
+        outline: 2px solid var(--focus-ring);
+        outline-offset: 4px;
+    }
+
+    .at-title,
+    #at-demo strong {
+        color: var(--text-main);
+    }
+
+    .at-title {
+        padding-bottom: 15px;
+        border-bottom: 1px solid var(--border-color);
+        font-size: 13.5px;
+        font-weight: 800;
+    }
+
+    #pasaporta .at-title svg {
+        width: 16px;
+        color: var(--color-green-dark);
+    }
+
+    .at-title small {
+        margin-left: auto;
+        background: var(--bg-footer);
+        color: var(--text-muted);
+        padding: 5px 7px;
+        letter-spacing: 1px;
+        border-radius: 4px;
+    }
+
+
+    /* Informacionet e veturës */
+
+    .at-car {
+        margin: 21px 0;
+        gap: 12px;
+    }
+
+    .at-car img {
+        object-fit: cover;
+        border-radius: 5px;
+        background: var(--bg-hero);
+    }
+
+    #at-demo .at-car strong {
+        font-size: 16px;
+        margin: 0 0 2px;
+    }
+
+    .at-car small {
+        margin-top: 4px;
+        letter-spacing: 0.6px;
+    }
+
+    #pasaporta .at-car svg {
+        margin-left: auto;
+        width: 29px;
+        height: 29px;
+        border: 1px solid var(--border-color);
+        padding: 5px;
+        border-radius: 7px;
+    }
+
+
+    /* ============================= */
+    /* SERVISIMET DHE RAPORTI        */
+    /* ============================= */
+
+    .at-tabs {
+        position: relative;
+    }
+
+    .at-tabs input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    .at-tabs label {
+        display: inline-block;
+        padding-bottom: 9px;
+        margin-right: 16px;
+        font-size: 13.5px;
+        cursor: pointer;
+        border-bottom: 2px solid transparent;
+    }
+
+    .at-tabs input:checked + label {
+        color: var(--text-main);
+        border-color: var(--focus-ring);
+    }
+
+    .at-history,
+    .at-report {
+        display: none;
+        min-height: 341px;
+        border-top: 1px solid var(--border-color);
+        padding: 20px 0 25px;
+    }
+
+    #at-service:checked ~ .at-history,
+    #at-report:checked ~ .at-report {
+        display: block;
+    }
+
+
+    /* Historiku i servisimeve */
+
+    .at-history li:not(:last-child) {
+        padding-bottom: 22px;
+    }
+
+    .at-history li:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: 10px;
+        top: 22px;
+        bottom: -1px;
+        border-left: 1px solid var(--border-color);
+    }
+
+    .at-history li:first-child::before {
+        background: var(--color-primary);
+    }
+
+    .at-history li:not(:first-child)::before {
+        content: "";
+
+        background: #eff6e7
+            url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235e832b' stroke-width='1.7'%3E%3Cpath d='M15 3a6 6 0 0 0-6 8l-6 6a2.8 2.8 0 0 0 4 4l6-6a6 6 0 0 0 8-7l-4 4-4-1-1-4 4-4z'/%3E%3C/svg%3E")
+            center / 12px no-repeat;
+    }
+
+    .at-tabs span {
+        display: block;
+        width: fit-content;
+        margin: 5px 0 2px;
+        color: var(--shade-586552);
+        background: #eff6e7;
+        padding: 2px 5px;
+        border-radius: 3px;
+    }
+
+
+    /* Raporti i mekanikut */
+
+    .at-report {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .at-report strong:last-of-type {
+        margin-top: 24px;
+    }
+
+
+    /* Fundi i kartelës */
+
+    .at-note {
+        gap: 6px;
+        border-top: 1px solid var(--border-color);
+        padding-top: 13px;
+    }
+
+    #pasaporta .at-note svg {
+        width: 11px;
+    }
+
+    .at-note::after {
+        margin-left: auto;
+    }
+
+
+    /* ============================= */
+    /* RESPONSIVE DESIGN             */
+    /* ============================= */
+
+    @media (max-width: 820px) {
+
+        #pasaporta {
+            padding: 48px 20px;
+        }
+
+        .at-layout {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 36px;
+            max-width: 540px;
+        }
+
+        .at-copy {
+            padding: 0;
+        }
+
+        .at-copy h2 {
+            font-size: clamp(30px, 8vw, 44px);
+        }
+
+        #at-demo {
+            transform: none;
+            padding: 20px 16px;
+        }
+
+    }
+
+    @media (max-width: 440px) {
+
+        #pasaporta {
+            padding-inline: 14px;
+        }
+
+        #pasaporta .at-car svg {
+            display: none;
+        }
+
+        .at-car img {
+            width: 24%;
+            height: 54px;
+        }
+
+        .at-tabs label {
+            font-size: 12px;
+            margin-right: 6px;
+        }
 
     }
   
