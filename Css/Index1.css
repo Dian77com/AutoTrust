@@ -2,6 +2,7 @@
         font-family: "Manrope", Arial, sans-serif;
         padding: 0 30px;
         margin: 0;
+
     }
 
     .logoheader {
@@ -9,6 +10,10 @@
         justify-content: left;
         align-items: center;
         gap: 10px;
+    }
+    .katHeader1{
+        font-weight: 1000;
+        color: var(--color-dark);
     }
 
     #Header {
@@ -23,8 +28,42 @@
         z-index: 100;
         min-height: 92px;
         padding: 0px 120px;
-        border-bottom: 1px solid #c1c1c1;
+        border-bottom: 1px solid #e7e7e7;
 
+
+    }
+
+
+
+    .kataloguInfo button{
+        width: auto;
+        height: 40px;
+        border-radius: 5px;
+        border: 1px solid #e7e7e7;
+        background-color: white;
+        color: var(--text-muted);
+        font-weight: 700;
+        cursor: pointer;
+        padding: 0px 20px;
+    }
+    .katabuttons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .btnMehistorik,.btnTeruajtur{
+        margin-left: 5px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+
+
+    }
+
+    .kataloguInfo button:hover{
+        background-color: #E2E7E4;
 
     }
 
@@ -68,16 +107,62 @@
         align-items: center;
         flex-direction: column;
     }
-    .choiceT{
+    #kataloguMakinave{
+        width: 85%;
+        margin-top: 50px;
+        display: flex;
+        justify-content:space-between;
+        align-items:  center;
+        height: auto;
+
+    }
+    .katText1{
+        color:var(--text-muted);
+        font-size: 11px;
+        font-weight: 1000;
+        letter-spacing: 2px;
+    }
+    .kataloguInfo{
+
+
+    }
+    .kataRendit{
+        display: inline;
+    }
+    .kataSasiat{
+        margin-top: 50px;
+        color: var(--text-muted);
+        font-weight: 800;
+
+
+    }
+    .kataRendit{
+        margin-top: 20px;
+        color: var(--text-muted);
+        font-weight: 800;
+        font-size: 14px;
+    }
+    #chose{
+        margin-top: 20px;
+        border: none;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    .choiceTt{
+        text-align: right;
+    }
+    .choiceT,.choiceTt{
         color: var(--text-muted);
         font-weight: 1000;
         font-size: 13px;
+
     }
+
     .choices{
         display: flex;
         justify-content: space-between;
         align-items: center;
-        width: 95%;
+        width: 85%;
         min-height: 150px;
         background-color: none;
         margin-top: 100px;
@@ -148,23 +233,170 @@
         line-height: 2;
         margin-top: -20px;
     }
+    .fotocar{
+        background-image: url(../Photos/mercedesCclass.jpg);
+        width: 92.5%;
+        height: 50%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        padding: 15px;
+
+
+        
+    }
+    .fotocar1{
+        background-image: url(../Photos/DB2016AU00877_web_1600.jpg);
+        width: 92.5%;
+        height: 50%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        padding: 15px;
+    }
+    .caravantages{
+        color: var(--text-muted);
+        font-size: 12px;
+        font-weight: 800;
+        margin: 0px;
+        margin-top: 5px;
+    }
+    .type{
+        font-size: 20px;
+        font-weight: bolder;
+        margin: 0px;
+        margin-top: -5px;
+        padding: 0px;
+    }
+    .Topdetails{
+        display: flex;
+        justify-content: space-between;
+        padding: 0px;
+        margin: 0px;
+    }
+    .fotocar2{
+        background-image: url(../Photos/bmw6.jpg);
+        width: 92.5%;
+        height: 50%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        padding: 15px;
+    }
+    #katalogucars{
+        display: flex;
+        justify-content: space-between;
+        align-items:center ;
+        flex-direction: row;
+        margin-top: 20px;
+        width: 85%;
+        height: auto;
+
+        
+
+    }
+    .carCard{
+        width: 400px;
+        height: 475px;
+        background-color: white;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .categoria{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        color: #4F6E21;
+        font-weight: 800;
+        gap: 5px;
+        width: fit-content;
+        padding: 0px 10px;
+        height: 30px;
+        border-radius: 5px;
+        background-color: var(--color-primary);
+
+        
+    }
+    .bottomcontent{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 175px;
+        background-color: rgba(0, 0, 0, 0.7);
+        width: fit-content;
+        height: 15px;
+        color: white;
+        font-weight: 800;
+        font-size: 12px;
+        padding: 5px 5px;
+        border-radius: 5px;
+        gap: 5px;
+    }
+    .topcontent{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .heart{
+        width: 30px;
+        height: 30px;
+        background-color: white;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+    .yearmodel{
+        color: var(--text-muted);
+        font-size: 13px;
+        font-weight: 800;
+
+    }
+    .vendi{
+        color: var(--text-muted);
+        font-size: 13px;
+        font-weight: 800;
+
+    }
+    .cardeatils{
+        width: 90%;
+        height:50%;
+        background-color: white;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        padding: 5px 20px;
+    }
 
     #bodysection {
+        
         background-image: linear-gradient(90deg, rgba(10, 21, 21), rgba(0, 0, 0, 0.15)),
             url("../Photos/bmw-hero.png");
-        min-width: 90%;
-        height: 600px;
+        width: 85%;
+        height: 550px;
         border-radius: 10px;
         background-repeat: no-repeat;
         background-size: cover; 
-        background-position: top;
-        padding: 20px 40px;
-        margin-top: 30px;
+        background-position: center;
+        padding: 20px 110px;
+        margin-top: 110px;
     }
     #FiltroVeturen{
         width:100%;
         height:120px;
-        margin-top:70px;
+        margin-top:30px;
         border-radius:10px;
         background-color:var(--bg-card);
         border:1px solid var(--border-color);
@@ -172,6 +404,101 @@
         justify-content:center;
         align-items:center;
         gap:15px;
+    }
+    .cardeatils {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    padding: 14px 20px;
+    color: var(--color-dark);
+    }
+
+    .cardeatils .Topdetails {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cardeatils .yearmodel,
+    .cardeatils .vendi,
+    .cardeatils .caravantages,
+    .cardeatils .cmimDemo {
+        margin: 0;
+        color: var(--text-muted);
+        font-size: 13px;
+        font-weight: 800;
+        line-height: 1.3;
+    }
+
+    .cardeatils .yearmodel {
+        letter-spacing: 1px;
+    }
+
+    .cardeatils .carvendi,
+    .cardeatils .carSpecs span,
+    .cardeatils .detajeVetura {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .cardeatils .carvendi {
+        color: var(--text-muted);
+    }
+
+    .cardeatils .type {
+        margin: 7px 0 4px;
+        font-size: 23px;
+        font-weight: 800;
+        line-height: 1.15;
+    }
+
+    .cardeatils .carSpecs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+        margin-top: 16px;
+        color: var(--text-muted);
+        font-size: 13px;
+        font-weight: 800;
+        line-height: 1.3;
+    }
+
+    .cardeatils .cardFundit {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+        padding-top: 13px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .cardeatils .carCmimi {
+        margin: 0 0 4px;
+        font-size: 28px;
+        font-weight: 800;
+        line-height: 1.05;
+    }
+
+    .cardeatils .detajeVetura {
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 5px;
+        background-color: white;
+        color: var(--color-dark);
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 800;
+        cursor: pointer;
+    }
+
+    .cardeatils .detajeVetura:hover {
+        background-color: var(--bg-section);
     }
     .GjejVeturen{
         display: flex;
@@ -196,7 +523,7 @@
     }
     .div1{
         margin-left:20px;
-        width:365px;
+        width:285px;
         height:auto;
         display:flex;
         justify-content:space-between;
@@ -209,7 +536,7 @@
     }
 
     #Marka{
-        width:315px;
+        width:245px;
         height:auto;
         background-color:"none";
         border:none;
@@ -330,6 +657,7 @@
         margin-left: 15px;
         cursor:pointer;
     }
+
 
     .text  .Carinfo,
     .text  .Carinfo-stuff {
