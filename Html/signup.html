@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Regjistrohu | AutoTrust</title>
+
+    <link rel="stylesheet" href="../Css/klienti.css">
+
+    <link rel="icon" type="image/png"
+        href="../Photos/AutoTrustsmallphoto.png">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap">
+
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index1.html" class="logo">
+
+            <img src="../Photos/AutoTrustlogo.png"
+                width="40"
+                height="40"
+                alt="AutoTrust">
+
+            AutoTrust<span>.</span>
+
+        </a>
+
+        <a href="index1.html" class="kthehu">
+            ← Ballina
+        </a>
+
+    </header>
+
+    <main>
+
+        <section class="prezantimi">
+
+            <p>AUTOTRUST / KLIENT</p>
+
+            <h2>
+                Një fillim i ri.<br>
+                <span>Një rrugë e jotja.</span>
+            </h2>
+
+            <svg viewBox="0 0 460 180">
+
+                <path d="M36 126L24 118L30 89L62 78L115 71L179 31Q190 25 212 25H279Q297 25 313 40L349 68L411 77L431 94L436 120L407 126H394M320 126H146M70 126H36"/>
+
+                <path d="M137 71L186 40Q195 36 215 36H232V71ZM245 36H276Q294 36 306 48L330 69L245 71ZM149 84H171M250 84H272M32 92L74 89L63 99H30M421 87L381 85L398 98H432"/>
+
+                <circle cx="108" cy="126" r="32"/>
+                <circle cx="357" cy="126" r="32"/>
+
+                <circle cx="108" cy="126" r="15"/>
+                <circle cx="357" cy="126" r="15"/>
+
+                <path d="M8 159H452M159 114H305"/>
+
+            </svg>
+
+        </section>
+
+        <section class="paneli">
+
+            <p class="roli">Llogari klienti</p>
+
+            <h1>Krijo llogari</h1>
+
+            <p class="pershkrimi">
+                Plotëso të dhënat për t'u regjistruar.
+            </p>
+
+            <form id="signup" method="post">
+
+                <label for="emri">
+                    Emri dhe mbiemri
+                </label>
+
+                <input type="text"
+                    id="emri"
+                    placeholder="Emri dhe mbiemri"
+                    autocomplete="name"
+                    maxlength="60"
+                    required>
+
+                <label for="email">
+                    Emaili
+                </label>
+
+                <input type="email"
+                    id="email"
+                    placeholder="Emaili juaj"
+                    autocomplete="email"
+                    required>
+
+                <label for="fjalekalimi">
+                    Fjalëkalimi
+                </label>
+
+                <input type="password"
+                    id="fjalekalimi"
+                    placeholder="Së paku 8 karaktere"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required>
+
+                <label for="perserit">
+                    Konfirmo fjalëkalimin
+                </label>
+
+                <input type="password"
+                    id="perserit"
+                    placeholder="Përsërite fjalëkalimin"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required>
+
+                <p id="njoftimi" role="status"></p>
+
+                <button type="submit">
+                    Regjistrohu si klient
+                </button>
+
+            </form>
+
+            <p class="lidhja">
+
+                Ke llogari?
+
+                <a href="login.html">
+                    Kyçu
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../Js/klienti.js"></script>
+
+</body>
+
+</html>
