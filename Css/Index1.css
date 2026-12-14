@@ -585,6 +585,22 @@
         font-weight: bolder;
         color: var(--text-muted);
     }
+    .KycuButton{
+        margin-left: 20px;
+        min-height: 42px;
+        font-size: 14px;
+        padding: 0 20px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: none;
+        gap: 10px;
+        font-weight: bold;
+        color: white;
+        background-color: var(--color-primary);
+        cursor: pointer;
+    }
 
     #GarazhiHeader {
         display: flex;
